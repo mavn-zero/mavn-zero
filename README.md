@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/summit-dark.svg">
-  <img align="right" width="340" src="assets/summit-light.svg" alt="Summit Above Clouds ASCII art">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bonsai-dark.svg">
+  <img align="right" width="280" src="assets/bonsai-light.svg" alt="Animated binary bonsai tree">
 </picture>
 
 ### Mavn
