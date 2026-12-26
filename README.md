@@ -1,16 +1,16 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bonsai-dark.svg">
+  <img align="right" width="280" src="assets/bonsai-light.svg" alt="Animated binary bonsai tree">
+</picture>
 
-<!--
-**mavn-zero/mavn-zero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Mavn
 
-Here are some ideas to get you started:
+Studying cybersecurity, building tools, learning Rust, Blender, music, and just
+a thousand more. NixOS, btw.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Drawn to systems programming and low-level security—ooh, that bare metal!
+
+[GitHub](https://github.com/mavn-zero?tab=repositories) ·
+[Contact](mailto:mavn.arc@email.com)
+
+<br clear="right">
